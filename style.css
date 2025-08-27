@@ -1,0 +1,6 @@
+body{ background: rgb(130, 89, 13);
+}
+div{ background-color: black;border: 5px red solid;}
+h1{color: cadetblue;}
+p{color: rgba(255, 255, 255, 0.71); padding: 1rem;}
+img{width: 50%;}
